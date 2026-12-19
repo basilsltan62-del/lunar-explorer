@@ -44,7 +44,7 @@ For any point you click and any start date, LUNAR EXPLORER:
 2. **Read the decision board.** Tap any tile to see how its number was computed.
 3. **Ask "What should I do?"** for a better date or site, plan a route, or run the live check against NASA.
 
-Open the hosted tool on desktop or mobile. DexLab requires email verification. The tool supports Arabic and English.
+The tool is one self-contained HTML file: it works **offline** (download `app/index.html` and open it in any modern browser), on desktop and phone, in **Arabic and English**. No server, no sign-in.
 
 ## NASA data
 
@@ -93,7 +93,7 @@ Rover routes use A* search over slope and illumination. Tools: Python (NumPy, Sc
 | Path | Content |
 |---|---|
 | `index.html` | project home page: tool, video and resources (English, with Arabic) |
-| `app/index.html` | Redirect to the DexLab registration and sign-in page |
+| `app/index.html` | the tool (single self-contained file; opens in English, Arabic from the EN/ع button) |
 | `presentation.html` | animated presentation with Arabic/English toggle, voice-over script and the project video |
 | `slides/`, `guide/` | the 7-slide deck and the user guide, English and Arabic (PDF) |
 | `validation/` | 300-point comparison with NASA's map (CSV) |
@@ -132,4 +132,4 @@ Code: MIT (see `LICENSE`). NASA data are in the public domain; images in this re
 
 ---
 
-**بالعربية:** LUNAR EXPLORER أداة لتخطيط البعثات عند القطب الجنوبي للقمر. تحسب الأفق الحقيقي لأي نقطة من بيانات ناسا، وترصد الشمس والأرض ساعة بساعة، وتحوّل ذلك إلى قرار، وتختبر نفسها مقابل خرائط ناسا المنشورة. تعمل بالعربية والإنكليزية بعد تسجيل الدخول. فريق DexLab 1 · جازان، المملكة العربية السعودية.
+**بالعربية:** LUNAR EXPLORER أداة لتخطيط البعثات عند القطب الجنوبي للقمر. تحسب الأفق الحقيقي لأي نقطة من بيانات ناسا، وترصد الشمس والأرض ساعة بساعة، وتحوّل ذلك إلى قرار، وتختبر نفسها مقابل خرائط ناسا المنشورة. تعمل بالعربية والإنكليزية وبلا إنترنت. فريق DexLab 1 · جازان، المملكة العربية السعودية.
